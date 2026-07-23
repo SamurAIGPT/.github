@@ -55,13 +55,54 @@ Everything below is free, MIT-licensed, and either integrates with muapi or is p
 
 Production-ready Next.js apps — Stripe billing, credits, NextAuth, Prisma, and muapi generation built in. All built on the shared [ai-saas-starter](https://github.com/SamurAIGPT/ai-saas-starter) boilerplate.
 
-**Photo & portrait:** [ai-tryon](https://github.com/SamurAIGPT/ai-tryon) · [ai-headshot-generator](https://github.com/SamurAIGPT/ai-headshot-generator) · [old-photo-restore](https://github.com/SamurAIGPT/old-photo-restore) · [ai-royal-portrait](https://github.com/SamurAIGPT/ai-royal-portrait) · [ai-wedding-photo](https://github.com/SamurAIGPT/ai-wedding-photo) · [ai-professional-makeup-generator](https://github.com/SamurAIGPT/ai-professional-makeup-generator) · [ai-hair-style-simulator](https://github.com/SamurAIGPT/ai-hair-style-simulator) · [ai-tattoo-try-on](https://github.com/SamurAIGPT/ai-tattoo-try-on) · [ai-kid-to-adult-prediction](https://github.com/SamurAIGPT/ai-kid-to-adult-prediction) · [ai-fitness-body-simulator](https://github.com/SamurAIGPT/ai-fitness-body-simulator) · [magicself-ai](https://github.com/SamurAIGPT/magicself-ai) · [ai-group-photo](https://github.com/SamurAIGPT/ai-group-photo) · [ai-travel-studio](https://github.com/SamurAIGPT/ai-travel-studio) · [ai-pet-portrait](https://github.com/SamurAIGPT/ai-pet-portrait)
+#### Photo & portrait
 
-**Video & generation:** [seedance-2-generator](https://github.com/SamurAIGPT/seedance-2-generator) · [veo4-video-generator](https://github.com/SamurAIGPT/veo4-video-generator) · [nano-banana-generator](https://github.com/SamurAIGPT/nano-banana-generator) · [ai-clipping-generator](https://github.com/SamurAIGPT/ai-clipping-generator) · [ai-kissing-video-generator](https://github.com/SamurAIGPT/ai-kissing-video-generator) · [ai-meme-generator](https://github.com/SamurAIGPT/ai-meme-generator)
+- [ai-tryon](https://github.com/SamurAIGPT/ai-tryon)
+- [ai-headshot-generator](https://github.com/SamurAIGPT/ai-headshot-generator)
+- [old-photo-restore](https://github.com/SamurAIGPT/old-photo-restore)
+- [ai-royal-portrait](https://github.com/SamurAIGPT/ai-royal-portrait)
+- [ai-wedding-photo](https://github.com/SamurAIGPT/ai-wedding-photo)
+- [ai-professional-makeup-generator](https://github.com/SamurAIGPT/ai-professional-makeup-generator)
+- [ai-hair-style-simulator](https://github.com/SamurAIGPT/ai-hair-style-simulator)
+- [ai-tattoo-try-on](https://github.com/SamurAIGPT/ai-tattoo-try-on)
+- [ai-kid-to-adult-prediction](https://github.com/SamurAIGPT/ai-kid-to-adult-prediction)
+- [ai-fitness-body-simulator](https://github.com/SamurAIGPT/ai-fitness-body-simulator)
+- [magicself-ai](https://github.com/SamurAIGPT/magicself-ai)
+- [ai-group-photo](https://github.com/SamurAIGPT/ai-group-photo)
+- [ai-travel-studio](https://github.com/SamurAIGPT/ai-travel-studio)
+- [ai-pet-portrait](https://github.com/SamurAIGPT/ai-pet-portrait)
 
-**Business & productivity:** [amazon-product-studio](https://github.com/SamurAIGPT/amazon-product-studio) · [resale-photo-enhancer](https://github.com/SamurAIGPT/resale-photo-enhancer) · [pet-product-studio](https://github.com/SamurAIGPT/pet-product-studio) · [ai-real-estate-stager](https://github.com/SamurAIGPT/ai-real-estate-stager) · [clearmark-ai](https://github.com/SamurAIGPT/clearmark-ai) · [blogger-cms](https://github.com/SamurAIGPT/blogger-cms) · [social-post](https://github.com/SamurAIGPT/social-post) · [ai-logo-studio](https://github.com/SamurAIGPT/ai-logo-studio) · [ai-business-card](https://github.com/SamurAIGPT/ai-business-card) · [ai-resume-builder](https://github.com/SamurAIGPT/ai-resume-builder) · [mail-wise](https://github.com/SamurAIGPT/mail-wise) · [geo-checker](https://github.com/SamurAIGPT/geo-checker) · [prompt-architect](https://github.com/SamurAIGPT/prompt-architect) · [ai-knowledge-base](https://github.com/SamurAIGPT/ai-knowledge-base)
+#### Video & generation
 
-**Lifestyle & fun:** [ai-character-studio](https://github.com/SamurAIGPT/ai-character-studio) · [ai-room-declutter](https://github.com/SamurAIGPT/ai-room-declutter) · [my-podcast](https://github.com/SamurAIGPT/my-podcast)
+- [seedance-2-generator](https://github.com/SamurAIGPT/seedance-2-generator)
+- [veo4-video-generator](https://github.com/SamurAIGPT/veo4-video-generator)
+- [nano-banana-generator](https://github.com/SamurAIGPT/nano-banana-generator)
+- [ai-clipping-generator](https://github.com/SamurAIGPT/ai-clipping-generator)
+- [ai-kissing-video-generator](https://github.com/SamurAIGPT/ai-kissing-video-generator)
+- [ai-meme-generator](https://github.com/SamurAIGPT/ai-meme-generator)
+
+#### Business & productivity
+
+- [amazon-product-studio](https://github.com/SamurAIGPT/amazon-product-studio)
+- [resale-photo-enhancer](https://github.com/SamurAIGPT/resale-photo-enhancer)
+- [pet-product-studio](https://github.com/SamurAIGPT/pet-product-studio)
+- [ai-real-estate-stager](https://github.com/SamurAIGPT/ai-real-estate-stager)
+- [clearmark-ai](https://github.com/SamurAIGPT/clearmark-ai)
+- [blogger-cms](https://github.com/SamurAIGPT/blogger-cms)
+- [social-post](https://github.com/SamurAIGPT/social-post)
+- [ai-logo-studio](https://github.com/SamurAIGPT/ai-logo-studio)
+- [ai-business-card](https://github.com/SamurAIGPT/ai-business-card)
+- [ai-resume-builder](https://github.com/SamurAIGPT/ai-resume-builder)
+- [mail-wise](https://github.com/SamurAIGPT/mail-wise)
+- [geo-checker](https://github.com/SamurAIGPT/geo-checker)
+- [prompt-architect](https://github.com/SamurAIGPT/prompt-architect)
+- [ai-knowledge-base](https://github.com/SamurAIGPT/ai-knowledge-base)
+
+#### Lifestyle & fun
+
+- [ai-character-studio](https://github.com/SamurAIGPT/ai-character-studio)
+- [ai-room-declutter](https://github.com/SamurAIGPT/ai-room-declutter)
+- [my-podcast](https://github.com/SamurAIGPT/my-podcast)
 
 ## Docs & model access
 
